@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-station-wagon-field-car",
+      "kind": "compile",
+      "source": "source/station-wagon-field-car.vibe",
+      "out": "dist/station-wagon-field-car.hmc"
+    }
+  ]
+}

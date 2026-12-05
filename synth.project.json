@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "station-wagon-field-car",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/station-wagon-field-car",
+  "entry_source": "source/station-wagon-field-car.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
