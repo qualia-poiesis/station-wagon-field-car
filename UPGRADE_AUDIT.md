@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `station-wagon-field-car`
 
-- **Local Path:** `C:\github\poiesis\station-wagon-field-car`
+- **Local Path:** `urn:local:sanitized-path
 - **Target GitHub Repository:** `https://github.com/qualia-poiesis/station-wagon-field-car` (**NOT ON GITHUB**)
 - **Asset Family:** `drivable_vehicle_vessel`
 - **Assigned Execution Batch:** **Wave 4 — Showcase Vehicles, Civic Buildings & Cotter Corridor**
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `True` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`urn:local:sanitized-path)
 - **`enipedia`** (*Enipedia - Energy Industry Data*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL, **Colab High-RAM Burst**)
 - **`artxscienceinternational-wikidata`** (*Wikidata entry for Art × Science International*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL)
 - **`dbpedia`** (*DBpedia*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)

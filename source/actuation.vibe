@@ -1,8 +1,8 @@
 import "vibe:0.1/math" as math;
 requires [capability("capability.invoke")];
 
-// station-wagon-field-car runtime actuation (made_world / prop_structure)
-// Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+// Field Study Station Wagon (station-wagon-field-car) — domain-authentic runtime actuation (vehicle)
+// Copyright (c) 2026 Timothy Charles Holborn — CC BY-NC-ND 4.0
 
 pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
     if x < lo { return lo; }
@@ -12,58 +12,57 @@ pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
 
 pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
     return {
-        entity_iri: "https://qualia.poiesis.org/entities/station-wagon-field-car",
-        domain: "made_world",
+        entity_iri: "https://ns.civics.au/entities/station-wagon-field-car",
+        asset_class: "vehicle",
         grounded_datum_y_m: terrain_y,
-        mechanism_state: "rest_alert",
-        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        epoch_year: clamp(epoch_year, 2012.0, 2026.0),
+        clips: ["IdleParked", "DriveCruiseWheelSpin", "SteerAckermannSweep", "SuspensionJounceRebound", "TailgateCampOpen"],
+        human_review_status: "PENDING_HUMAN_REVIEW",
         non_violent: true
     };
 }
 
-pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
-    let two_pi = 6.283185307179586;
-    let breath = 0.5 + 0.5 * math.sin(two_pi * 0.35 * time_s);
-    let sway = 0.04 * clamp(wind_ms, 0.0, 18.0) * math.sin(two_pi * 0.25 * time_s);
-    let gait = clamp(speed_ms / 1.5, 0.0, 1.0);
-    return {
-        morph_respiratory_or_service: breath,
-        morph_wind_or_suspension: sway,
-        clip_weight_rest: 1.0 - gait,
-        clip_weight_active: gait
-    };
+effect fn on_tick(speed_ms: f64, time_s: f64, param_a: f64) {
+    let wheel_spin_rad = speed_ms * time_s / 0.33;
+    let steer_rad = clamp(param_a, -0.52, 0.52);
+    let jounce_m = 0.018 * clamp(speed_ms / 24.0, 0.0, 1.0) * math.sin(6.283185307179586 * 1.45 * time_s);
+    return capability.invoke("poiesis.vehicle.evaluate_ackermann_drive", {
+        entity_iri: "https://ns.civics.au/entities/station-wagon-field-car",
+        wheel_spin_rad: wheel_spin_rad,
+        steer_ackermann_rad: steer_rad,
+        suspension_jounce_m: jounce_m,
+        brake_heat_01: clamp(speed_ms / 36.0, 0.0, 1.0)
+    });
 }
 
 pure fn on_trigger(trigger_id: f64, distance_m: f64) {
-    let proximity = if distance_m < 28.0 { 1.0 } else { 0.0 };
+    let in_range = if distance_m < 14.0 { 1.0 } else { 0.0 };
     return {
+        entity_iri: "https://ns.civics.au/entities/station-wagon-field-car",
         trigger_id: trigger_id,
-        proximity_wake: proximity,
-        yield_or_open: proximity,
+        in_range: in_range,
         non_violent: true
     };
 }
 
-pure fn on_macro(macro_id: f64, season_01: f64) {
+pure fn on_macro(macro_id: f64, value_01: f64) {
     return {
+        entity_iri: "https://ns.civics.au/entities/station-wagon-field-car",
         macro_id: macro_id,
-        season_01: clamp(season_01, 0.0, 1.0),
-        phenology_or_epoch_blend: clamp(season_01, 0.0, 1.0)
+        normalized_value: clamp(value_01, 0.0, 1.0)
     };
 }
 
-pure fn summarize_observation(satiety_or_load_01: f64, visitors: f64) {
+pure fn summarize_observation(state_01: f64, observers: f64) {
     return {
-        entity_iri: "https://qualia.poiesis.org/entities/station-wagon-field-car",
-        asset_class: "prop_structure",
-        load_01: clamp(satiety_or_load_01, 0.0, 1.0),
-        visitor_count: visitors,
-        summary: "station-wagon-field-car nominal; SKL2 rig, EONT triggers, and GTOP sockets addressable"
+        entity_iri: "https://ns.civics.au/entities/station-wagon-field-car",
+        asset_class: "vehicle",
+        mass_kg: 1585.00,
+        state_01: clamp(state_01, 0.0, 1.0),
+        observer_count: observers,
+        human_review_status: "PENDING_HUMAN_REVIEW"
     };
 }
 
-let sample_spawn = on_spawn(0.0, 2024.0);
-let sample_tick = on_tick(0.4, 1.2, 2.0);
-let sample_trigger = on_trigger(1.0, 12.0);
-let sample_macro = on_macro(1.0, 0.5);
-let sample_summary = summarize_observation(0.7, 1.0);
+let initial_spawn = on_spawn(0.0, 2012.0);
+let sample_tick = on_tick(1.2, 0.5, 0.4);

@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/station-wagon-field-car",
+  "@id": "https://ns.civics.au/entities/station-wagon-field-car",
   "slug": "station-wagon-field-car",
   "title": "Station Wagon Field Car",
   "source_repo": "poiesis",
@@ -204,5 +204,5 @@
       "inspection_lore_q42": "dist/artefact.q42"
     }
   },
-  "entity_iri": "https://qualia.poiesis.org/entities/station-wagon-field-car"
+  "entity_iri": "https://ns.civics.au/entities/station-wagon-field-car"
 }

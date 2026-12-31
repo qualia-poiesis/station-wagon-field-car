@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:station-wagon-field-car:port:> .
 
 design:rev1 a made:Artefact , made:PassengerVehicle , dcat:Dataset ;
-    owl:sameAs <did:q42:design:station_wagon_field_car> ;
+    rdfs:Resource <did:q42:design:station_wagon_field_car> ;
     dct:identifier <urn:qualia:design:station-wagon-field-car:rev1> , <did:q42:design:station_wagon_field_car> ;
     rdfs:label "Corridor Touring Sedan & Field Station Wagon"@en ;
     dct:title "Corridor Touring Sedan & Field Station Wagon — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;

@@ -1,44 +1,76 @@
-@context:
-  qualia: "https://qualiadb.org/ontology#"
-  poiesis: "https://qualia.poiesis.org/ontology#"
-  dcterms: "http://purl.org/dc/terms/"
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/station-wagon-field-car"
-"@type": "poiesis:EngineeredArtefactTwin"
-domain: "made_world"
-fiction: true
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/station-wagon-field-car
+'@type': poiesis:EngineeredArtefactTwin
+name: station-wagon-field-car
+slug: station-wagon-field-car
+title: Field Study Station Wagon
+domain: made_world
+asset_class: vehicle
+fiction: false
 export_ai_tools: true
-dcterms:title: "Station Wagon Field Car"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Field Study Station Wagon
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "structural_foundation_grade_and_material_continuum_m64"
-  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
-  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
-  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
-  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
-  L5: "community_grounds_circular_resource_and_socket_ecology"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+  L0: tyre_contact_ground_plane_m64
+  L1: skl2_ackermann_wheel_roofbox_and_hatch_tree
+  L2: suspension_sag_and_tyre_patch_flex
+  L3: metallic_coat_glass_roofbox_elastomer
+  L4: cabin_ergonomics_and_aux_power_bus
+  L5: tow_hitch_roof_rack_and_field_kit_sockets
+  L6_QuantumPhysics: principled_bsdf_clearcoat_and_vehicle_emf
 artifacts:
-  hmc: "dist/station-wagon-field-car.hmc"
-  primary_10d: "dist/station-wagon-field-car-pbr.10d"
+  hmc: dist/station-wagon-field-car.hmc
+  primary_10d: dist/station-wagon-field-car-pbr.10d
   lods:
-    - "dist/lods/lod0.10d"
-    - "dist/lods/lod1.10d"
-    - "dist/lods/lod2.10d"
-  gtop_q42: "dist/station-wagon-field-car-gtop.q42"
-  index_q42: "dist/index.q42"
-  artefact_q42: "dist/artefact.q42"
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/station-wagon-field-car-film-h5.10d
+  - dist/derivatives/station-wagon-field-car-game-h4-slim.10d
+  - dist/derivatives/station-wagon-field-car-cartoon.10d
+  gtop_q42: dist/station-wagon-field-car-gtop.q42
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:6f484d6e210919e94ac10acb7661bf0500827caaaee752f4568862962ced5618"
-  pre_upgrade_sha256: "6f484d6e210919e94ac10acb7661bf0500827caaaee752f4568862962ced5618"
+  was_derived_from: urn:sha256:6f484d6e210919e94ac10acb7661bf0500827caaaee752f4568862962ced5618
+  pre_upgrade_sha256: 6f484d6e210919e94ac10acb7661bf0500827caaaee752f4568862962ced5618
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -0.91
+  - 0.0
+  - -2.385
+  aabb_max_m:
+  - 0.91
+  - 1.5
+  - 2.385
+  coordinate_frame: right_handed_y_up_meters

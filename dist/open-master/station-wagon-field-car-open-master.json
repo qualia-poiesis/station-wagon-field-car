@@ -1,0 +1,27 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "station-wagon-field-car",
+  "org": "poiesis",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/station-wagon-field-car-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/station-wagon-field-car-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/station-wagon-field-car-cartoon.10d",
+  "resolution": 1024,
+  "ktx2_keys": [
+    "textures/ktx2/4021f2273d669b7abd3141747333c7f933644838797057b6039bc300985e85b8/rgba8.ktx2",
+    "textures/ktx2/d664dd0ca794aa681f7d5bd8bd7ffa0be889b2f51cdce0ddf7ec43c771c46ac4/rgba8.ktx2",
+    "textures/ktx2/59193571e8a68566b8110ab8dae356f97f79d59d77686f90961848aba3cb92c4/rgba8.ktx2",
+    "textures/ktx2/d6cdb6fe1547704693d2a76c84c03983dba64c707646da5a42f5315214b06c73/rgba8.ktx2",
+    "textures/ktx2/caf6187a5848badc6fec2a789dc98166ece2f83b963dfe7d6998680c23a582ab/rgba8.ktx2",
+    "textures/ktx2/3a926757e2e9c07aa62cc0caa60f1adef330ec5b8fc2850cce7bfc638b9e05bc/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/station-wagon-field-car",
+  "png_textures": [
+    "dist/textures/4021f2273d669b7abd3141747333c7f933644838797057b6039bc300985e85b8.png",
+    "dist/textures/d664dd0ca794aa681f7d5bd8bd7ffa0be889b2f51cdce0ddf7ec43c771c46ac4.png",
+    "dist/textures/59193571e8a68566b8110ab8dae356f97f79d59d77686f90961848aba3cb92c4.png",
+    "dist/textures/d6cdb6fe1547704693d2a76c84c03983dba64c707646da5a42f5315214b06c73.png",
+    "dist/textures/caf6187a5848badc6fec2a789dc98166ece2f83b963dfe7d6998680c23a582ab.png",
+    "dist/textures/3a926757e2e9c07aa62cc0caa60f1adef330ec5b8fc2850cce7bfc638b9e05bc.png"
+  ]
+}

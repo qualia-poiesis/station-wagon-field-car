@@ -10,7 +10,7 @@
 
 - **Class:** `made:PassengerVehicle`
 - **SI Dimensions:** `3.04 m (L) × 1.78 m (W) × 1.42 m (H)` · **Mass:** `1620.0 kg`
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{vehicles.rs,vehicle_cabins.rs,vehicle_exterior.rs} (rig car-trailer).
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from urn:local:sanitized-path (rig car-trailer).
 
 ## 2. Authored Sub-Assemblies & Multi-Clip Kinetics (`43` parts, `56` morphism calls)
 

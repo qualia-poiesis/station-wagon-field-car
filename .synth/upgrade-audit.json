@@ -1,7 +1,7 @@
 {
   "slug": "station-wagon-field-car",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\station-wagon-field-car",
+  "local_path": "<workspace>\poiesis\\station-wagon-field-car",
   "target_github_repo": "https://github.com/qualia-poiesis/station-wagon-field-car",
   "family_id": "drivable_vehicle_vessel",
   "batch_wave": "Wave 4 — Showcase Vehicles, Civic Buildings & Cotter Corridor",

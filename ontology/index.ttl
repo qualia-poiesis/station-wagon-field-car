@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:station-wagon-field-car:> .
 
 design:rev1 a dcat:Dataset ;
-    owl:sameAs <did:q42:design:station_wagon_field_car> ;
+    rdfs:Resource <did:q42:design:station_wagon_field_car> ;
     dct:title "Corridor Touring Sedan & Field Station Wagon Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/qualia-poiesis> ;
     dcat:landingPage <https://github.com/qualia-poiesis/station-wagon-field-car> ;

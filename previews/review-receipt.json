@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 63504,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\station-wagon-field-car-20261121-013248-4c8e6d\\station-wagon-field-car.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/station-wagon-field-car-20261121-013248-4c8e6d/station-wagon-field-car.10d",
     "sha256": "4c5e533c747bda22157e576b0aa28dddbaf5a3285c3906c0b11e3676e39c3c6c"
   },
   "textures": {
