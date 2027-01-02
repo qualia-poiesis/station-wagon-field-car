@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 758912,
-    "path": "\\\\?\\C:\\github\\poiesis\\station-wagon-field-car\\dist\\station-wagon-field-car.10d",
+    "path": "station-wagon-field-car/dist/station-wagon-field-car.10d",
     "sha256": "28ec24e5366be71119d7b11affaf0fb9fee67ef5bf7631a76b03b960c4181e96"
   },
   "textures": {
     "asset_key": "outputs/station-wagon-field-car.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\station-wagon-field-car\\dist\\station-wagon-field-car.hmc",
+    "hmc_path": "station-wagon-field-car/dist/station-wagon-field-car.hmc",
     "hmc_sha256": "bc62c6020c6901f1bfd3f18d05f2fd395acc76508d25a3f19b13343d0054d6c3",
     "requested": 0,
     "resident": 0
